@@ -1,1 +1,4 @@
-venv/
+.venv/
+__pycache__/
+DOCUMENTACAO_ASSISTENTE.txt
+data/music_cache/
