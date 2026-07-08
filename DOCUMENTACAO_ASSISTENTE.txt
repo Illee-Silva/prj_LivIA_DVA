@@ -1,0 +1,56 @@
+DOCUMENTACAO DO ASSISTENTE VIRTUAL
+
+1. DESCRICAO DO PROJETO
+
+Este projeto e um assistente virtual desenvolvido em Python, com foco em uso via terminal e interacao por voz em portugues do Brasil. Ele foi criado para ouvir comandos do usuario, responder com fala e tambem mostrar no terminal o que foi ouvido e o que foi respondido. O assistente foi pensado para executar tarefas do dia a dia de forma simples, como informar hora e data, salvar lembretes, consultar agenda, fazer pesquisas, tocar musicas e contar piadas.
+
+O assistente inicia em modo de escuta continua e usa uma palavra de ativacao configuravel no arquivo assistant/config.py. Quando o comando e reconhecido, ele executa a acao correspondente sem depender de navegacao manual em navegador.
+
+2. FUNCIONALIDADES DA APLICACAO
+
+- Escuta de voz em portugues do Brasil.
+- Resposta por fala e tambem exibicao no terminal.
+- Comando de ativacao configuravel no arquivo de configuracao.
+- Consulta de horas e data atual.
+- Consulta da agenda do dia com leitura de eventos cadastrados em planilha Excel.
+- Consulta da agenda inteira, com leitura sequencial.
+- Adicao de compromissos na agenda.
+- Salvamento e leitura de lembretes locais.
+- Pesquisa no Google com resposta extraida direto no programa.
+- Contagem de piadas.
+- Tocador de musica com download sob demanda e reproducao local.
+- Comando para ajustar o volume da musica por porcentagem, por exemplo: "livia volume 20%".
+- Comando para parar o que estiver em execucao.
+- Modo de escuta continua com ativacao e desativacao por comando.
+
+3. TECNOLOGIAS UTILIZADAS
+
+- Python 3.14
+- numpy: tratamento de dados de audio.
+- openpyxl: leitura e escrita da planilha da agenda.
+- edge-tts: sintese de voz em portugues do Brasil.
+- pyttsx3: alternativa de sintese de voz quando necessario.
+- sounddevice: captura de audio e reproducao local.
+- SpeechRecognition: reconhecimento de fala.
+- yt-dlp: download de musicas sob demanda.
+- miniaudio: apoio no tratamento e reproducao de audio.
+- imageio-ffmpeg: conversao de audio quando necessario.
+
+4. REFERENCIAS
+
+- README.md do projeto, com comandos e exemplos de uso.
+- assistant/config.py, onde ficam o nome do assistente, palavra de ativacao e palavras-chave dos comandos.
+- requirements.txt, com a lista de bibliotecas utilizadas.
+- Documentacao oficial das bibliotecas:
+  - edge-tts
+  - pyttsx3
+  - sounddevice
+  - SpeechRecognition
+  - yt-dlp
+  - miniaudio
+  - openpyxl
+  - imageio-ffmpeg
+
+5. OBSERVACOES FINAIS
+
+O projeto foi desenvolvido para funcionar como assistente de terminal, com linguagem natural simples e recursos voltados para produtividade. A musica e tocada localmente e o assistente pode ser adaptado facilmente alterando o arquivo assistant/config.py.

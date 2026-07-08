@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "lembrete",
+    "content": "lembrete",
+    "created_at": "2026-06-11T17:31:51"
+  },
+  {
+    "kind": "lembrete",
+    "content": "comprar leite",
+    "created_at": "2026-06-11T17:32:03"
+  },
+  {
+    "kind": "lembrete",
+    "content": "pagar conta",
+    "created_at": "2026-06-11T17:32:14"
+  }
+]

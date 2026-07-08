@@ -1,0 +1,9 @@
+numpy>=1.26
+openpyxl>=3.1
+edge-tts>=6.1.12
+pyttsx3>=2.90
+sounddevice>=0.5
+SpeechRecognition>=3.10
+yt-dlp>=2025.1.15
+miniaudio>=1.71
+imageio-ffmpeg>=0.6.0
